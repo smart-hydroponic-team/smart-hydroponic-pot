@@ -2,11 +2,30 @@
 
 namespace ProvisioningValidator
 {
+    namespace
+    {
+        bool hasNonEmptyLength(const String& value)
+        {
+            return value.length() > 0;
+        }
+    }
+
     bool validate(const Config::ProvisioningConfig& config)
     {
-        return config.wifiSsid.length() > 0 &&
-               config.wifiPassword.length() > 0 &&
-               config.apiUsername.length() > 0 &&
-               config.apiPassword.length() > 0;
+        const String* fields[] = {
+            &config.wifiSsid,
+            &config.wifiPassword,
+            &config.apiUsername,
+            &config.apiPassword};
+
+        for (const String* field : fields)
+        {
+            if (field == nullptr || !hasNonEmptyLength(*field))
+            {
+                return false;
+            }
+        }
+
+        return true;
     }
 }
