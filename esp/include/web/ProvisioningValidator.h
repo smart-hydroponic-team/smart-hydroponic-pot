@@ -1,7 +1,8 @@
-#pragma once
-
-#include "config/ProvisioningConfig.h"
-
 namespace ProvisioningValidator {
-    bool validate(const Config::ProvisioningConfig& config);
+    bool validate(
+        const char* ssid,
+        const char* wifiPassword,
+        const char* username,
+        const char* apiPassword
+    );
 }
