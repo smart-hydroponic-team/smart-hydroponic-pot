@@ -1,6 +1,9 @@
 
 
 #include "web/ProvisioningServer.h"
+#include "web/ProvisioningValidator.h"
+#include "config/ProvisioningConfig.h"
+
 #include <ArduinoJson.h>
 #include <WebServer.h>
 
