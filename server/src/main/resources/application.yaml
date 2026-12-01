@@ -1,0 +1,10 @@
+spring:
+  application:
+    name: smart-hydroponic-pot-server
+  datasource:
+    url: jdbc:postgresql://localhost:5432/hydroponic
+    username: hydroponic
+    password: hydroponic
+    driver-class-name: org.postgresql.Driver
+  flyway:
+    enabled: true

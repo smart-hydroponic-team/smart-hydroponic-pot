@@ -1,6 +1,6 @@
 .git
 .gitignore
-.idea
+.idea/
 .vscode
 target/
 build/
