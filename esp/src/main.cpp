@@ -1,13 +1,13 @@
-
 #include <Arduino.h>
 
 #include "network/AccessPoint.h"
 #include "web/ProvisioningServer.h"
 #include "config/ProvisioningManager.h"
+#include "identity/DeviceIdentity.h"
 
 void setup()
 {
-    Serial.begin(9600);
+    Serial.begin(115200);
 
     if (!AccessPoint::start())
     {
@@ -25,6 +25,14 @@ void setup()
     }
 
     Serial.println("LittleFS initialized");
+
+    if (!DeviceIdentity::begin())
+    {
+        Serial.println("Failed to initialize device identity");
+        return;
+    }
+
+    Serial.println("Device identity initialized");
 
     Config::ProvisioningConfig config;
 

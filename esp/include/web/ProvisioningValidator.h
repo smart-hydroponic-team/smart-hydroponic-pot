@@ -1,5 +1,3 @@
-#pragma once
-
 #include "config/ProvisioningConfig.h"
 
 namespace ProvisioningValidator {
