@@ -1,4 +1,4 @@
-package smart.hydroponic.team.hydroponic.pot.hydroponic_pot;
+package smart.hydroponic.team.hydroponic.pot;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

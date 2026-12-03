@@ -1,4 +1,4 @@
-package smart.hydroponic.team.hydroponic.pot.hydroponic_pot;
+package smart.hydroponic.team.hydroponic.pot;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
