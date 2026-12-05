@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Smart Hydroponic Pot – inteligentna doniczka hydroponiczna. Projekt studencki.">
+  <meta name="theme-color" content="#0d1322">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="Smart Hydroponic Pot">
+  <meta property="og:description" content="Pionowa doniczka hydroponiczna, którą doglądasz z telefonu. Projekt studencki.">
+  <title>Smart Hydroponic Pot</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <p class="hero__eyebrow">Projekt studencki</p>
+        <h1>Smart Hydroponic Pot</h1>
+        <p class="hero__lead">Pionowa doniczka hydroponiczna, którą doglądasz z telefonu.</p>
+      </div>
+      <div class="hero__visual">
+        <img class="hero__image" src="img/hydroponic-pot.png" width="462" height="632"
+             alt="Model 3D wieży hydroponicznej z trzema poziomami kieszeni na rośliny, zbiornikiem i ramą nośną">
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section>
+      <h2>O projekcie</h2>
+      <p class="about__intro">
+        Smart Hydroponic Pot to pionowa doniczka hydroponiczna, która sama dba o rośliny.
+        System tworzą trzy współpracujące części.
+      </p>
+      <ol class="flow">
+        <li class="flow__item">
+          <svg class="flow__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="6" y="6" width="12" height="12" rx="2"/>
+            <rect x="10" y="10" width="4" height="4"/>
+            <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+          </svg>
+          <h3>Sterownik ESP</h3>
+          <p>Odczytuje czujniki i steruje urządzeniem.</p>
+        </li>
+        <li class="flow__item">
+          <svg class="flow__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="7" rx="2"/>
+            <rect x="3" y="13" width="18" height="7" rx="2"/>
+            <path d="M7 7.5h.01M7 16.5h.01"/>
+          </svg>
+          <h3>Serwer z API</h3>
+          <p>Gromadzi dane z doniczki i udostępnia je aplikacji.</p>
+        </li>
+        <li class="flow__item">
+          <svg class="flow__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="7" y="2" width="10" height="20" rx="2"/>
+            <path d="M11 18h2"/>
+          </svg>
+          <h3>Aplikacja mobilna</h3>
+          <p>Pozwala podglądać stan uprawy i nią zarządzać.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Stan prac</h2>
+      <!-- Item modifiers: timeline__item--done / --progress / --planned (keep the badge in sync) -->
+      <ol class="timeline">
+        <li class="timeline__item timeline__item--progress">
+          <div class="timeline__head">
+            <h3>Model 3D konstrukcji</h3>
+            <span class="badge badge--progress">w trakcie</span>
+          </div>
+          <p>Projekt wieży z kieszeniami na rośliny, zbiornikiem i ramą.</p>
+        </li>
+        <li class="timeline__item timeline__item--progress">
+          <div class="timeline__head">
+            <h3>Oprogramowanie sterownika ESP</h3>
+            <span class="badge badge--progress">w trakcie</span>
+          </div>
+          <p>Tożsamość urządzenia oraz konfiguracja i połączenie Wi-Fi.</p>
+        </li>
+        <li class="timeline__item timeline__item--progress">
+          <div class="timeline__head">
+            <h3>Strona WWW</h3>
+            <span class="badge badge--progress">w trakcie</span>
+          </div>
+          <p>Wizytówka projektu, którą właśnie oglądasz.</p>
+        </li>
+        <li class="timeline__item timeline__item--planned">
+          <div class="timeline__head">
+            <h3>Serwer i API</h3>
+            <span class="badge badge--planned">planowane</span>
+          </div>
+          <p>Przyjmowanie i przechowywanie danych z doniczki.</p>
+        </li>
+        <li class="timeline__item timeline__item--planned">
+          <div class="timeline__head">
+            <h3>Aplikacja mobilna</h3>
+            <span class="badge badge--planned">planowane</span>
+          </div>
+          <p>Podgląd stanu uprawy i sterowanie doniczką.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section>
+      <h2>Zespół</h2>
+      <ul class="team">
+        <li class="team__member">
+          <span class="team__avatar" aria-hidden="true">BN</span>
+          <span class="team__name">Bartłomiej Nowak</span>
+        </li>
+        <li class="team__member">
+          <span class="team__avatar" aria-hidden="true">PK</span>
+          <span class="team__name">Przemysław Karczewski</span>
+        </li>
+        <li class="team__member">
+          <span class="team__avatar" aria-hidden="true">BJ</span>
+          <span class="team__name">Bartosz John</span>
+        </li>
+        <li class="team__member">
+          <span class="team__avatar" aria-hidden="true">ŁA</span>
+          <span class="team__name">Łukasz Adamczewski</span>
+        </li>
+        <li class="team__member">
+          <span class="team__avatar" aria-hidden="true">OH</span>
+          <span class="team__name">Olivier Hasterok</span>
+        </li>
+        <li class="team__member team__member--supervisor">
+          <span class="team__avatar" aria-hidden="true">DM</span>
+          <span>
+            <span class="team__role">Opiekun projektu</span>
+            <span class="team__name">Dawid Maliszewski</span>
+          </span>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__name">Smart Hydroponic Pot</p>
+      <a href="https://github.com/smart-hydroponic-team/smart-hydroponic-pot">Repozytorium projektu na GitHubie</a>
+    </div>
+  </footer>
+</body>
+</html>
