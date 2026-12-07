@@ -9,6 +9,8 @@ void setup()
 {
     Serial.begin(115200);
 
+    Serial.println(FIRMWARE_VERSION);
+
     if (!AccessPoint::start())
     {
         Serial.println("Failed to start Access Point");
