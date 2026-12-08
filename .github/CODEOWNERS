@@ -1,0 +1,8 @@
+# Global repository owner
+*               @Bartek-Nowak
+
+# Subsystem owners
+/esp/           @Bartek-Nowak
+/server/        @ladamczewski
+/mobile/        @OHaast
+/web/           @OHaast
