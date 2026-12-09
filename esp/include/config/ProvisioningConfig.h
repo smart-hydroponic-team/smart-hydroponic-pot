@@ -8,7 +8,6 @@ namespace Config
     {
         String wifiSsid;
         String wifiPassword;
-        String apiUsername;
-        String apiPassword;
+        String deviceToken;
     };
 }

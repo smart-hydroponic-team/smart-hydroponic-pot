@@ -58,8 +58,7 @@ namespace ProvisioningManager
         JsonDocument document;
         document["wifi"]["ssid"] = config.wifiSsid;
         document["wifi"]["password"] = config.wifiPassword;
-        document["api"]["username"] = config.apiUsername;
-        document["api"]["password"] = config.apiPassword;
+        document["device"]["token"] = config.deviceToken;
 
         return writeJsonFile(document);
     }
@@ -75,8 +74,7 @@ namespace ProvisioningManager
         Config::ProvisioningConfig loadedConfig;
         loadedConfig.wifiSsid = document["wifi"]["ssid"].as<String>();
         loadedConfig.wifiPassword = document["wifi"]["password"].as<String>();
-        loadedConfig.apiUsername = document["api"]["username"].as<String>();
-        loadedConfig.apiPassword = document["api"]["password"].as<String>();
+        loadedConfig.deviceToken = document["device"]["token"].as<String>();
 
         if (!ProvisioningValidator::validate(loadedConfig))
         {
