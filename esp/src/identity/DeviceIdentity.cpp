@@ -1,9 +1,10 @@
-
 #include "identity/DeviceIdentity.h"
 
 #include <Arduino.h>
 #include <LittleFS.h>
 #include <esp_system.h>
+
+#include "auth/DeviceAuth.h"
 
 namespace DeviceIdentity
 {
@@ -100,5 +101,22 @@ namespace DeviceIdentity
     String getId()
     {
         return deviceId;
+    }
+
+    bool isPaired()
+    {
+        return !deviceId.isEmpty() && DeviceAuth::hasToken();
+    }
+
+    bool clear()
+    {
+        deviceId = "";
+
+        if (!LittleFS.exists(DEVICE_ID_FILE))
+        {
+            return true;
+        }
+
+        return LittleFS.remove(DEVICE_ID_FILE);
     }
 }

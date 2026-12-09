@@ -15,8 +15,7 @@ namespace ProvisioningValidator
         const String* fields[] = {
             &config.wifiSsid,
             &config.wifiPassword,
-            &config.apiUsername,
-            &config.apiPassword};
+            &config.deviceToken};
 
         for (const String* field : fields)
         {
